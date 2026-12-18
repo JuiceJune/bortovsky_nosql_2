@@ -1,0 +1,11 @@
+Завантажено записів: 10000
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Ліміт моделі: 512 токенів
+Текстів, довших за ліміт (будуть обрізані): 58 з 10000
+Batches: 100%|██████████| 157/157
+
+Оброблено текстів: 10000
+Розмірність ембеддингів: 768
+Норма першого ембеддингу: 1.000000
+
+Збережено в embeddings/embeddings.npy

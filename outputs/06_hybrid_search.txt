@@ -1,0 +1,174 @@
+BM25-індекс: 10000 документів (title + abstract)
+
+##########################################################################################
+ЗАПИТ (точний термін): "BERT fine-tuning"
+##########################################################################################
+BM25-токени запиту: ['bert', 'fine', 'tuning']
+
+--- BM25 ---
+1. [19.6407] Question-Answering System for Bangla: Fine-tuning BERT-Bangla for a Cl
+   cs.CL | 2024 | Roy Subal Chandra, Manik Md Motaleb Hossen
+2. [15.1036] How Much Do Code Language Models Remember? An Investigation on Data Ex
+   cs.CR | 2025 | Salerno Fabio, Al-Kaswan Ali, Izadi Maliheh
+3. [12.9510] Mitigating Noise Detriment in Differentially Private Federated Learnin
+   cs.LG | 2024 | Jin Huitong, Zhou Yipeng, Sheng Quan Z., Wen Shiting, Cui La
+4. [12.6407] Quantifying and Maximizing the Benefits of Back-End Noise Adaption on 
+   eess.AS | 2021 | Hooper Coleman, Tambe Thierry, Wei Gu-Yeon
+5. [12.1925] DR-LoRA: Dynamic Rank LoRA for Fine-Tuning Mixture-of-Experts Models
+   cs.AI | 2026 | Deng Guanzhi, Li Bo, Chen Ronghao, Liu Xiujin, Han Zhuo, Wan
+
+--- Векторний пошук (Pinecone, cosine) ---
+1. [0.8683] When Adaptive Rewards Hurt: Causal Probing and the Switching-Stability
+   cs.AI | 2026 | Li Yuanhang
+2. [0.8653] Investigating Recurrence and Eligibility Traces in Deep Q-Networks
+   cs.AI | 2017 | Harb Jean, Precup Doina
+3. [0.8638] Nature's Greatest Puzzles
+   hep-ph | 2005 | Quigg Chris
+4. [0.8626] Frequency-Based Hyperparameter Selection in Games
+   cs.LG | 2026 | Sanyal Aniket, Sidahmed Baraah A. M., Burkholz Rebekka, Chav
+5. [0.8593] X-RIC: An Agentic RAN-Intelligent Controller Benchmark for Enhancing R
+   cs.AI | 2026 | Al-Chaab Adhwaa, Younis Ayman, Pompili Dario
+
+--- Гібридний (RRF, k=60) ---
+1. [0.0164] Question-Answering System for Bangla: Fine-tuning BERT-Bangla for a Cl
+   cs.CL | 2024 | Roy Subal Chandra, Manik Md Motaleb Hossen | ранг BM25: 1, ранг вектор: —
+2. [0.0164] When Adaptive Rewards Hurt: Causal Probing and the Switching-Stability
+   cs.AI | 2026 | Li Yuanhang | ранг BM25: —, ранг вектор: 1
+3. [0.0161] How Much Do Code Language Models Remember? An Investigation on Data Ex
+   cs.CR | 2025 | Salerno Fabio, Al-Kaswan Ali, Izadi Maliheh | ранг BM25: 2, ранг вектор: —
+4. [0.0161] Investigating Recurrence and Eligibility Traces in Deep Q-Networks
+   cs.AI | 2017 | Harb Jean, Precup Doina | ранг BM25: —, ранг вектор: 2
+5. [0.0159] Mitigating Noise Detriment in Differentially Private Federated Learnin
+   cs.LG | 2024 | Jin Huitong, Zhou Yipeng, Sheng Quan Z., Wen Shiting, Cui La | ранг BM25: 3, ранг вектор: —
+
+У гібридному топ-5, але не в топ-5 окремих методів: 0
+
+RRF k=1 vs k=60:
+   k=1   ранги (BM25/вектор): (1/—), (—/1), (2/—), (—/2), (3/—)
+         RRF-скори: 0.5000, 0.5000, 0.3333, 0.3333, 0.2500
+   k=60  ранги (BM25/вектор): (1/—), (—/1), (2/—), (—/2), (3/—)
+         RRF-скори: 0.0164, 0.0164, 0.0161, 0.0161, 0.0159
+   Позицій, що збіглися: 5/5
+
+##########################################################################################
+ЗАПИТ (ім'я автора): "Yann LeCun convolutional networks"
+##########################################################################################
+BM25-токени запиту: ['yann', 'lecun', 'convolutional', 'networks']
+
+--- BM25 ---
+1. [11.9361] Incremental Learning in Deep Convolutional Neural Networks Using Parti
+   cs.CV | 2017 | Sarwar Syed Shakib, Ankit Aayush, Roy Kaushik
+2. [11.3061] MPNA: A Massively-Parallel Neural Array Accelerator with Dataflow Opti
+   cs.DC | 2018 | Hanif Muhammad Abdullah, Putra Rachmad Vidya Wicaksana, Tanv
+3. [11.0916] Robust Convolutional Neural Networks under Adversarial Noise
+   cs.LG | 2015 | Jin Jonghoon, Dundar Aysegul, Culurciello Eugenio
+4. [10.9685] Early-stage detection of cognitive impairment by hybrid quantum-classi
+   cs.LG | 2024 | Choi Junggu, Hur Tak, Park Daniel K., Shin Na-Young, Lee Seu
+5. [10.8358] Convolutional Neural Networks with Dynamic Regularization
+   cs.CV | 2019 | Wang Yi, Bian Zhen-Peng, Hou Junhui, Chau Lap-Pui
+
+--- Векторний пошук (Pinecone, cosine) ---
+1. [0.8728] No More DeLuLu: Physics-Inspired Kernel Networks for Geometrically-Gro
+   cs.LG | 2026 | Bouhsine Taha
+2. [0.8687] Itsy Bitsy SpiderNet: Fully Connected Residual Network for Fraud Detec
+   cs.LG | 2021 | Afanasiev Sergey, Smirnova Anastasiya, Kotereva Diana
+3. [0.8658] Recurrence along Depth: Deep Convolutional Neural Networks with Recurr
+   cs.CV | 2021 | Zhao Jingyu, Fang Yanwen, Li Guodong
+4. [0.8635] Solving the Spike Feature Information Vanishing Problem in Spiking Dee
+   cs.NE | 2022 | Sun Yinqian, Zeng Yi, Li Yang
+5. [0.8635] Recurrent Joint Embedding Predictive Architecture with Recurrent Forwa
+   cs.NE | 2024 | Velarde Osvaldo M, Parra Lucas C
+
+--- Гібридний (RRF, k=60) ---
+1. [0.0311] Itsy Bitsy SpiderNet: Fully Connected Residual Network for Fraud Detec
+   cs.LG | 2021 | Afanasiev Sergey, Smirnova Anastasiya, Kotereva Diana | ранг BM25: 7, ранг вектор: 2
+2. [0.0290] A rotation-equivariant convolutional neural network model of primary v
+   q-bio.NC | 2018 | Ecker Alexander S., Sinz Fabian H., Froudarakis Emmanouil, F | ранг BM25: 10, ранг вектор: 8
+3. [0.0164] Incremental Learning in Deep Convolutional Neural Networks Using Parti
+   cs.CV | 2017 | Sarwar Syed Shakib, Ankit Aayush, Roy Kaushik | ранг BM25: 1, ранг вектор: —
+4. [0.0164] No More DeLuLu: Physics-Inspired Kernel Networks for Geometrically-Gro
+   cs.LG | 2026 | Bouhsine Taha | ранг BM25: —, ранг вектор: 1
+5. [0.0161] MPNA: A Massively-Parallel Neural Array Accelerator with Dataflow Opti
+   cs.DC | 2018 | Hanif Muhammad Abdullah, Putra Rachmad Vidya Wicaksana, Tanv | ранг BM25: 2, ранг вектор: —
+
+У гібридному топ-5, але не в топ-5 окремих методів: 1
+   A rotation-equivariant convolutional neural network model of primary v (BM25: 10, вектор: 8)
+
+RRF k=1 vs k=60:
+   k=1   ранги (BM25/вектор): (1/—), (—/1), (7/2), (2/—), (3/—)
+         RRF-скори: 0.5000, 0.5000, 0.4583, 0.3333, 0.2500
+   k=60  ранги (BM25/вектор): (7/2), (10/8), (1/—), (—/1), (2/—)
+         RRF-скори: 0.0311, 0.0290, 0.0164, 0.0164, 0.0161
+   Позицій, що збіглися: 0/5
+
+--- BM25 + поле authors (додатково) ---
+1. [18.2383] Compact and Optimal Deep Learning with Recurrent Parameter Generators
+   cs.CV | 2021 | Wang Jiayun, Chen Yubei, Yu Stella X., Cheung Brian, LeCun Y
+2. [12.0196] Incremental Learning in Deep Convolutional Neural Networks Using Parti
+   cs.CV | 2017 | Sarwar Syed Shakib, Ankit Aayush, Roy Kaushik
+3. [11.2253] MPNA: A Massively-Parallel Neural Array Accelerator with Dataflow Opti
+   cs.DC | 2018 | Hanif Muhammad Abdullah, Putra Rachmad Vidya Wicaksana, Tanv
+4. [11.1151] Robust Convolutional Neural Networks under Adversarial Noise
+   cs.LG | 2015 | Jin Jonghoon, Dundar Aysegul, Culurciello Eugenio
+5. [10.8762] Early-stage detection of cognitive impairment by hybrid quantum-classi
+   cs.LG | 2024 | Choi Junggu, Hur Tak, Park Daniel K., Shin Na-Young, Lee Seu
+
+##########################################################################################
+ЗАПИТ (перефразування): "making computers understand human emotions from text"
+##########################################################################################
+BM25-токени запиту: ['making', 'computers', 'understand', 'human', 'emotions', 'text']
+
+--- BM25 ---
+1. [18.7784] MoEE: Mixture of Emotion Experts for Audio-Driven Portrait Animation
+   cs.CV | 2025 | Liu Huaize, Sun Wenzhang, Di Donglin, Sun Shibo, Yang Jiahui
+2. [16.4075] Learning Alignment for Multimodal Emotion Recognition from Speech
+   cs.CL | 2019 | Xu Haiyang, Zhang Hui, Han Kun, Wang Yun, Peng Yiping, Li Xi
+3. [15.2748] Towards Deeper Emotional Reflection: Crafting Affective Image Filters 
+   cs.CV | 2025 | Zhang Peixuan, Weng Shuchen, Tang Jiajun, Li Si, Shi Boxin
+4. [12.8140] Improving Automatic Evaluation of Large Language Models (LLMs) in Biom
+   cs.CL | 2025 | Laskar Md Tahmid Rahman, Jahan Israt, Dolatabadi Elham, Peng
+5. [12.5913] Autonomous Driving using Safe Reinforcement Learning by Incorporating 
+   cs.RO | 2019 | Chen Dong, Jiang Longsheng, Wang Yue, Li Zhaojian
+
+--- Векторний пошук (Pinecone, cosine) ---
+1. [0.8778] Learning Alignment for Multimodal Emotion Recognition from Speech
+   cs.CL | 2019 | Xu Haiyang, Zhang Hui, Han Kun, Wang Yun, Peng Yiping, Li Xi
+2. [0.8678] Sentiment and Sarcasm Classification with Multitask Learning
+   cs.CL | 2019 | Majumder Navonil, Poria Soujanya, Peng Haiyun, Chhaya Niyati
+3. [0.8656] Speech Emotion Diarization: Which Emotion Appears When?
+   cs.CL | 2023 | Wang Yingzhi, Ravanelli Mirco, Yacoubi Alya
+4. [0.8646] Can Machines Resonate with Humans? Evaluating the Emotional and Empath
+   cs.CL | 2024 | Manzoor Muhammad Arslan, Wang Yuxia, Wang Minghan, Nakov Pre
+5. [0.8634] Carrot and Stick: Inducing Self-Motivation with Positive & Negative Fe
+   cs.CL | 2024 | Sohn Jimin, Cho Jeihee, Lee Junyong, Heo Songmu, Han Ji-Eun,
+
+--- Гібридний (RRF, k=60) ---
+1. [0.0325] Learning Alignment for Multimodal Emotion Recognition from Speech
+   cs.CL | 2019 | Xu Haiyang, Zhang Hui, Han Kun, Wang Yun, Peng Yiping, Li Xi | ранг BM25: 2, ранг вектор: 1
+2. [0.0164] MoEE: Mixture of Emotion Experts for Audio-Driven Portrait Animation
+   cs.CV | 2025 | Liu Huaize, Sun Wenzhang, Di Donglin, Sun Shibo, Yang Jiahui | ранг BM25: 1, ранг вектор: —
+3. [0.0161] Sentiment and Sarcasm Classification with Multitask Learning
+   cs.CL | 2019 | Majumder Navonil, Poria Soujanya, Peng Haiyun, Chhaya Niyati | ранг BM25: —, ранг вектор: 2
+4. [0.0159] Towards Deeper Emotional Reflection: Crafting Affective Image Filters 
+   cs.CV | 2025 | Zhang Peixuan, Weng Shuchen, Tang Jiajun, Li Si, Shi Boxin | ранг BM25: 3, ранг вектор: —
+5. [0.0159] Speech Emotion Diarization: Which Emotion Appears When?
+   cs.CL | 2023 | Wang Yingzhi, Ravanelli Mirco, Yacoubi Alya | ранг BM25: —, ранг вектор: 3
+
+У гібридному топ-5, але не в топ-5 окремих методів: 0
+
+RRF k=1 vs k=60:
+   k=1   ранги (BM25/вектор): (2/1), (1/—), (—/2), (3/—), (—/3)
+         RRF-скори: 0.8333, 0.5000, 0.3333, 0.2500, 0.2500
+   k=60  ранги (BM25/вектор): (2/1), (1/—), (—/2), (3/—), (—/3)
+         RRF-скори: 0.0325, 0.0164, 0.0161, 0.0159, 0.0159
+   Позицій, що збіглися: 5/5
+
+==========================================================================================
+ПОРІВНЯЛЬНА ТАБЛИЦЯ (скільки з топ-5 містять ключове слово запиту — груба автоматична оцінка)
+==========================================================================================
+Запит                                                      BM25   Вектор   Гібрид
+BERT fine-tuning                                            1/5      0/5      1/5
+Yann LeCun convolutional networks                           0/5      0/5      0/5
+making computers understand human emotions from text        3/5      5/5      5/5
+
+Ключові слова: BERT | LeCun (в авторах) | emotion/sentiment/affect. Це лише підказка — релевантність варто оцінити, прочитавши назви вище.

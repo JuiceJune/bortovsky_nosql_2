@@ -1,0 +1,117 @@
+
+==========================================================================================
+ЧИСТИЙ СЕМАНТИЧНИЙ ПОШУК: "teaching machines to recognize objects in pictures"
+==========================================================================================
+1. [0.8556] Extracting Symbolic Sequences from Visual Representations via Self-Supervised Learning
+   cs.CV | 2025 | arXiv:2503.04900
+   This paper explores the potential of abstracting complex visual information into discrete, structured symbolic sequences using self-supervised learning (SSL). Inspired by how language abstracts and or...
+2. [0.8417] Hierarchical Deep Learning Architecture For 10K Objects Classification
+   cs.CV | 2015 | arXiv:1509.01951
+   Evolution of visual object recognition architectures based on Convolutional Neural Networks & Convolutional Deep Belief Networks paradigms has revolutionized artificial Vision Science. These architect...
+3. [0.8405] Deep learning for bioimage analysis
+   q-bio.QM | 2021 | arXiv:2107.02584
+   Deep learning has transformed the way large and complex image datasets can be processed, reshaping what is possible in bioimage analysis. As the complexity and size of bioimage data continues to grow,...
+4. [0.8345] What Vision-Language Models `See' when they See Scenes
+   cs.CL | 2021 | arXiv:2109.07301
+   Images can be described in terms of the objects they contain, or in terms of the types of scene or place that they instantiate. In this paper we address to what extent pretrained Vision and Language m...
+5. [0.8342] Real-time information retrieval from Identity cards
+   cs.CV | 2020 | arXiv:2003.12103
+   Information is frequently retrieved from valid personal ID cards by the authorised organisation to address different purposes. The successful information retrieval (IR) depends on the accuracy and tim...
+
+==========================================================================================
+ФІЛЬТР A: "reinforcement learning agent learns a policy from rewards"
+  year >= 2022 AND category == cs.LG
+==========================================================================================
+1. [0.8952] CT-DQN: Control-Tutored Deep Reinforcement Learning
+   cs.LG | 2022 | arXiv:2212.01343
+   One of the major challenges in Deep Reinforcement Learning for control is the need for extensive training to learn the policy. Motivated by this, we present the design of the Control-Tutored Deep Q-Ne...
+2. [0.8907] RL$^3$: Boosting Meta Reinforcement Learning via RL inside RL$^2$
+   cs.LG | 2023 | arXiv:2306.15909
+   Meta reinforcement learning (Meta-RL) methods such as RL$^2$ have emerged as promising approaches for learning data-efficient RL algorithms tailored to a given task distribution. However, they show po...
+3. [0.8901] Time-Efficient Reinforcement Learning with Stochastic Stateful Policies
+   cs.LG | 2023 | arXiv:2311.04082
+   Stateful policies play an important role in reinforcement learning, such as handling partially observable environments, enhancing robustness, or imposing an inductive bias directly into the policy str...
+4. [0.8848] Dynamic Learning Rate for Deep Reinforcement Learning: A Bandit Approach
+   cs.LG | 2024 | arXiv:2410.12598
+   In deep Reinforcement Learning (RL), the learning rate critically influences both stability and performance, yet its optimal value shifts during training as the environment and policy evolve. Standard...
+5. [0.8830] MetaCURL: Non-stationary Concave Utility Reinforcement Learning
+   cs.LG | 2024 | arXiv:2405.19807
+   We explore online learning in episodic loop-free Markov decision processes on non-stationary environments (changing losses and probability transitions). Our focus is on the Concave Utility Reinforceme...
+
+==========================================================================================
+ФІЛЬТР B: "reinforcement learning agent learns a policy from rewards"
+  year < 2015, будь-яка категорія
+==========================================================================================
+1. [0.8608] Synthesizing Manipulation Sequences for Under-Specified Tasks using Unrolled Markov Random Fields
+   cs.RO | 2013 | arXiv:1306.5707
+   Many tasks in human environments require performing a sequence of navigation and manipulation steps involving objects. In unstructured human environments, the location and configuration of the objects...
+2. [0.8320] Transient Diversity in Multi-Agent Systems
+   cs.AI | 2003 | arXiv:cs/0310010
+   Diversity is an important aspect of highly efficient multi-agent teams. We introduce the main factors that drive a multi-agent system in either direction along the diversity scale. A metric for divers...
+3. [0.8268] Landau Theory of Adaptive Integration in Computational Intelligence
+   stat.ML | 2010 | arXiv:1006.1828
+   Computational Intelligence (CI) is a sub-branch of Artificial Intelligence paradigm focusing on the study of adaptive mechanisms to enable or facilitate intelligent behavior in complex and changing en...
+4. [0.8249] Particle filter-based Gaussian process optimisation for parameter inference
+   stat.CO | 2013 | arXiv:1311.0689
+   We propose a novel method for maximum likelihood-based parameter inference in nonlinear and/or non-Gaussian state space models. The method is an iterative procedure with three steps. At each iteration...
+5. [0.8224] Towards Personalized Prostate Cancer Therapy Using Delta-Reachability Analysis
+   q-bio.QM | 2014 | arXiv:1410.7346
+   Recent clinical studies suggest that the efficacy of hormone therapy for prostate cancer depends on the characteristics of individual patients. In this paper, we develop a computational framework for ...
+
+==========================================================================================
+БЕЗ ФІЛЬТРА (для порівняння): "reinforcement learning agent learns a policy from rewards"
+==========================================================================================
+1. [0.8994] Reinforcement Learning with Time-dependent Goals for Robotic Musicians
+   cs.RO | 2020 | arXiv:2011.05715
+   Reinforcement learning is a promising method to accomplish robotic control tasks. The task of playing musical instruments is, however, largely unexplored because it involves the challenge of achieving...
+2. [0.8966] Negative Learning Rates and P-Learning
+   cs.AI | 2016 | arXiv:1603.08253
+   We present a method of training a differentiable function approximator for a regression task using negative examples. We effect this training using negative learning rates. We also show how this metho...
+3. [0.8952] CT-DQN: Control-Tutored Deep Reinforcement Learning
+   cs.LG | 2022 | arXiv:2212.01343
+   One of the major challenges in Deep Reinforcement Learning for control is the need for extensive training to learn the policy. Motivated by this, we present the design of the Control-Tutored Deep Q-Ne...
+4. [0.8923] Improving Generalization of Reinforcement Learning with Minimax Distributional Soft Actor-Critic
+   cs.LG | 2020 | arXiv:2002.05502
+   Reinforcement learning (RL) has achieved remarkable performance in numerous sequential decision making and control tasks. However, a common problem is that learned nearly optimal policy always overfit...
+5. [0.8907] RL$^3$: Boosting Meta Reinforcement Learning via RL inside RL$^2$
+   cs.LG | 2023 | arXiv:2306.15909
+   Meta reinforcement learning (Meta-RL) methods such as RL$^2$ have emerged as promising approaches for learning data-efficient RL algorithms tailored to a given task distribution. However, they show po...
+
+Кандидатів у фільтрі A: 329, у фільтрі B: 3075, всього статей: 10000
+Спільних статей A і B: 0
+Спільних з видачею без фільтра: A — 2, B — 0
+Середній score: A — 0.8888, B — 0.8334, без фільтра — 0.8948
+
+==========================================================================================
+ПОРІВНЯННЯ МЕТРИК (локально): "teaching machines to recognize objects in pictures"
+==========================================================================================
+Норми векторів корпусу: min=1.000000, max=1.000000; норма запиту: 1.000000
+
+--- Cosine similarity (↓ від найбільшої) ---
+1. [0.8556] paper_6856 | cs.CV | 2025 | Extracting Symbolic Sequences from Visual Representations via Self-Sup
+2. [0.8417] paper_1976 | cs.CV | 2015 | Hierarchical Deep Learning Architecture For 10K Objects Classification
+3. [0.8405] paper_4521 | q-bio.QM | 2021 | Deep learning for bioimage analysis
+4. [0.8345] paper_4633 | cs.CL | 2021 | What Vision-Language Models `See' when they See Scenes
+5. [0.8342] paper_3813 | cs.CV | 2020 | Real-time information retrieval from Identity cards
+
+--- Dot product (↓ від найбільшого) ---
+1. [0.8556] paper_6856 | cs.CV | 2025 | Extracting Symbolic Sequences from Visual Representations via Self-Sup
+2. [0.8417] paper_1976 | cs.CV | 2015 | Hierarchical Deep Learning Architecture For 10K Objects Classification
+3. [0.8405] paper_4521 | q-bio.QM | 2021 | Deep learning for bioimage analysis
+4. [0.8345] paper_4633 | cs.CL | 2021 | What Vision-Language Models `See' when they See Scenes
+5. [0.8342] paper_3813 | cs.CV | 2020 | Real-time information retrieval from Identity cards
+
+--- L2-distance (↑ від найменшої) ---
+1. [0.5374] paper_6856 | cs.CV | 2025 | Extracting Symbolic Sequences from Visual Representations via Self-Sup
+2. [0.5627] paper_1976 | cs.CV | 2015 | Hierarchical Deep Learning Architecture For 10K Objects Classification
+3. [0.5648] paper_4521 | q-bio.QM | 2021 | Deep learning for bioimage analysis
+4. [0.5754] paper_4633 | cs.CL | 2021 | What Vision-Language Models `See' when they See Scenes
+5. [0.5759] paper_3813 | cs.CV | 2020 | Real-time information retrieval from Identity cards
+
+Порівняння видачі:
+  cosine == dot (той самий порядок): True
+  cosine == L2  (той самий порядок): True
+  перевірка ‖a−b‖² = 2 − 2·cos: макс. похибка 1.49e-07
+
+Pinecone top-5 == локальний cosine top-5: True
+  макс. різниця score Pinecone vs локальний: 7.21e-05

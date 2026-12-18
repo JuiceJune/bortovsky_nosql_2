@@ -1,0 +1,108 @@
+Завантажено готові ненормалізовані ембеддинги з embeddings/embeddings_raw.npy
+
+==========================================================================================
+НОРМИ НЕНОРМАЛІЗОВАНИХ ВЕКТОРІВ
+==========================================================================================
+min=13.474  max=19.790  mean=16.535  std=0.924  max/min=1.47x
+Кореляція норми з довжиною тексту (слів): -0.343
+raw / ‖raw‖ vs embeddings.npy: макс. різниця 1.19e-07 (той самий напрям — нормалізація змінює лише довжину)
+
+Найкоротші вектори:
+  ‖v‖=13.474 | 234 слів | Magnetic dynamos powered by white dwarf superficial convection
+  ‖v‖=13.485 | 311 слів | Evidence of intra-binary shock emission from the redback pulsar PSR J1
+  ‖v‖=13.593 | 229 слів | Levy processes: Capacity and Hausdorff dimension
+Найдовші вектори:
+  ‖v‖=19.790 |  31 слів | Existence of almost automorphic solution in distribution for a class o
+  ‖v‖=19.641 |  20 слів | Markov partitions for non-transitive expansive flows
+  ‖v‖=19.590 |  22 слів | Choosing the best resource by method of mamdani
+
+==========================================================================================
+ЗАПИТ: "teaching machines to recognize objects in pictures"  (‖q‖=19.459)
+==========================================================================================
+
+--- Cosine similarity ---
+1. [  0.8556] ‖v‖=17.671 | cs.CV        | Extracting Symbolic Sequences from Visual Representations vi
+2. [  0.8417] ‖v‖=16.929 | cs.CV        | Hierarchical Deep Learning Architecture For 10K Objects Clas
+3. [  0.8405] ‖v‖=17.532 | q-bio.QM     | Deep learning for bioimage analysis
+4. [  0.8345] ‖v‖=16.951 | cs.CL        | What Vision-Language Models `See' when they See Scenes
+5. [  0.8342] ‖v‖=17.590 | cs.CV        | Real-time information retrieval from Identity cards
+
+--- Dot product ---
+1. [313.5551] ‖v‖=19.590 | cs.DC        | Choosing the best resource by method of mamdani
+2. [299.1734] ‖v‖=19.166 | cs.SE        | Evolving Algebras and Partial Evaluation
+3. [298.8603] ‖v‖=19.367 | physics.soc-ph | Pairwise comparisons of typological profiles (of languages)
+4. [298.7035] ‖v‖=18.452 | cs.AI        | Classifications of the Summative Assessment for Revised Bloo
+5. [298.5300] ‖v‖=19.641 | math.DS      | Markov partitions for non-transitive expansive flows
+
+--- L2-distance ---
+1. [ 10.1242] ‖v‖=17.671 | cs.CV        | Extracting Symbolic Sequences from Visual Representations vi
+2. [ 10.5227] ‖v‖=16.929 | cs.CV        | Hierarchical Deep Learning Architecture For 10K Objects Clas
+3. [ 10.6090] ‖v‖=17.532 | q-bio.QM     | Deep learning for bioimage analysis
+4. [ 10.7474] ‖v‖=16.951 | cs.CL        | What Vision-Language Models `See' when they See Scenes
+5. [ 10.8035] ‖v‖=16.969 | cs.CV        | A Non-Linear Neuron Based Detection of Isolated Pixels in Bi
+
+Спільних з cosine: dot — 0/5, L2 — 4/5
+Середня норма в топі: cosine — 17.335, dot — 19.243, L2 — 17.210 (середня по корпусу — 16.535)
+
+==========================================================================================
+ЗАПИТ: "reinforcement learning agent learns a policy from rewards"  (‖q‖=19.893)
+==========================================================================================
+
+--- Cosine similarity ---
+1. [  0.8994] ‖v‖=17.012 | cs.RO        | Reinforcement Learning with Time-dependent Goals for Robotic
+2. [  0.8966] ‖v‖=18.632 | cs.AI        | Negative Learning Rates and P-Learning
+3. [  0.8953] ‖v‖=17.051 | cs.LG        | CT-DQN: Control-Tutored Deep Reinforcement Learning
+4. [  0.8923] ‖v‖=17.328 | cs.LG        | Improving Generalization of Reinforcement Learning with Mini
+5. [  0.8908] ‖v‖=16.854 | cs.LG        | RL$^3$: Boosting Meta Reinforcement Learning via RL inside R
+
+--- Dot product ---
+1. [332.3328] ‖v‖=18.632 | cs.AI        | Negative Learning Rates and P-Learning
+2. [320.8178] ‖v‖=18.255 | cs.AI        | Investigating Recurrence and Eligibility Traces in Deep Q-Ne
+3. [317.6959] ‖v‖=19.590 | cs.DC        | Choosing the best resource by method of mamdani
+4. [312.2993] ‖v‖=18.999 | cs.CY        | An agent-based model of modal choice with perception biases 
+5. [310.8570] ‖v‖=18.000 | cs.RO        | Unsupervised Skill Discovery for Robotic Manipulation throug
+
+--- L2-distance ---
+1. [  8.7410] ‖v‖=17.012 | cs.RO        | Reinforcement Learning with Time-dependent Goals for Robotic
+2. [  8.8448] ‖v‖=18.632 | cs.AI        | Negative Learning Rates and P-Learning
+3. [  8.8948] ‖v‖=17.051 | cs.LG        | CT-DQN: Control-Tutored Deep Reinforcement Learning
+4. [  8.9905] ‖v‖=17.328 | cs.LG        | Improving Generalization of Reinforcement Learning with Mini
+5. [  9.0823] ‖v‖=16.854 | cs.LG        | RL$^3$: Boosting Meta Reinforcement Learning via RL inside R
+
+Спільних з cosine: dot — 1/5, L2 — 5/5
+Середня норма в топі: cosine — 17.375, dot — 18.695, L2 — 17.375 (середня по корпусу — 16.535)
+
+==========================================================================================
+ЗАПИТ: "dark matter distribution in galaxy clusters"  (‖q‖=18.167)
+==========================================================================================
+
+--- Cosine similarity ---
+1. [  0.8583] ‖v‖=16.547 | astro-ph.GA  | Differences in the Physical Properties of Satellite Galaxies
+2. [  0.8547] ‖v‖=16.077 | astro-ph.CO  | Stringent Constraints on Self-Interacting Dark Matter Using 
+3. [  0.8515] ‖v‖=17.356 | astro-ph     | Precision measurement of cosmic magnification from 21 cm emi
+4. [  0.8513] ‖v‖=16.492 | astro-ph.GA  | Baryons Shaping Dark Matter Haloes
+5. [  0.8496] ‖v‖=15.829 | astro-ph.CO  | Ultralight fuzzy dark matter review
+
+--- Dot product ---
+1. [275.0506] ‖v‖=19.215 | nucl-th      | Broad Band Equilibration of Strangeness
+2. [275.0474] ‖v‖=19.087 | hep-th       | Some Remarks On Superstring Phenomenology
+3. [270.3239] ‖v‖=18.549 | hep-ph       | Mini Black Holes from Ultrahigh Energy Cosmic Neutrinos
+4. [270.1369] ‖v‖=18.803 | hep-ph       | Possible Prescription to Avoid Chromomagnetic Instability in
+5. [268.5757] ‖v‖=18.423 | hep-th       | Intro to Effective Field Theories and Inflation
+
+--- L2-distance ---
+1. [  9.3724] ‖v‖=16.547 | astro-ph.GA  | Differences in the Physical Properties of Satellite Galaxies
+2. [  9.4457] ‖v‖=16.077 | astro-ph.CO  | Stringent Constraints on Self-Interacting Dark Matter Using 
+3. [  9.5861] ‖v‖=16.492 | astro-ph.GA  | Baryons Shaping Dark Matter Haloes
+4. [  9.5883] ‖v‖=15.829 | astro-ph.CO  | Ultralight fuzzy dark matter review
+5. [  9.7116] ‖v‖=17.356 | astro-ph     | Precision measurement of cosmic magnification from 21 cm emi
+
+Спільних з cosine: dot — 0/5, L2 — 5/5
+Середня норма в топі: cosine — 16.460, dot — 18.815, L2 — 16.460 (середня по корпусу — 16.535)
+
+==========================================================================================
+ПІДСУМОК (скільки статей з топ-5 cosine збереглось)
+==========================================================================================
+  dot 0/5 | L2 4/5 | teaching machines to recognize objects in pictures
+  dot 1/5 | L2 5/5 | reinforcement learning agent learns a policy from rewards
+  dot 0/5 | L2 5/5 | dark matter distribution in galaxy clusters

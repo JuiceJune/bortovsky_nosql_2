@@ -1,0 +1,8 @@
+.env
+.venv/
+data/
+embeddings/
+arxiv-metadata-oai-snapshot.json
+arxiv.zip
+__pycache__/
+.idea/

@@ -1,0 +1,152 @@
+Вибрано 30 статей: від 301 до 485 слів (медіана по всьому датасету — 145)
+
+==========================================================================================
+СТАТИСТИКА ЧАНКІВ (ліміт 80 слів, overlap fixed = 20)
+==========================================================================================
+fixed     чанків:  158 | на статтю: 5.3 | слів: min=21, mean=76, max=80 | закінчуються посеред речення: 126 (80%)
+semantic  чанків:  156 | на статтю: 5.2 | слів: min=24, mean=61, max=83 | закінчуються посеред речення: 3 (2%)
+
+Приклад розбиття: "Normal form near orbit segments of convex Hamiltonian systems"
+
+  [fixed]
+    #0 (80 слів): ... in the context of Hamiltonians which are convex in p, in the sense that $\partial$ 2 pp H
+    #1 (80 слів): ... H + u and H/(1 -- u) have the same level one energy surface, hence their dynamics on this
+    #2 (80 слів): ...an correspond, up to parametrisation, to conformal perturbations of the metric. One of the
+
+  [semantic]
+    #0 (57 слів): ... Hamiltonian H, the set of potentials u such that H + u satisfies the property is generic.
+    #1 (61 слів): ...tonians by a small additive potential and perturbations by a positive factor close to one.
+    #2 (79 слів): ...e Hamiltonian correspond, up to parametrisation, to conformal perturbations of the metric.
+
+==========================================================================================
+ВПЛИВ OVERLAP НА FIXED-SIZE (розмір 80 слів)
+==========================================================================================
+  overlap= 0: чанків  128 | слів у чанках  9487 | дублювання +0%
+  overlap=10: чанків  152 | слів у чанках 10707 | дублювання +13%
+  overlap=20: чанків  158 | слів у чанках 12047 | дублювання +27%
+  overlap=40: чанків  220 | слів у чанках 17087 | дублювання +80%
+  overlap=60: чанків  404 | слів у чанках 31927 | дублювання +237%
+
+Векторів в 'arxiv-chunks-fixed': 158
+
+Векторів в 'arxiv-chunks-semantic': 156
+
+##########################################################################################
+ЗАПИТ: "helping blind people explore maps with sound and touch"
+##########################################################################################
+
+--- fixed (arxiv-chunks-fixed) ---
+1. [0.9265] Interactive audio-tactile maps for visually impaired people
+   чанк 5/5 (68 слів): to overcome these limitations. Indeed, interactive maps have the potential to provide a broad spectrum of the population with spatial knowledge, irrespective of age, impairment, skill level, or other factors. To this reg...
+2. [0.9035] Interactive audio-tactile maps for visually impaired people
+   чанк 2/5 (80 слів): important research area. Accessible geographic maps are helpful for acquiring knowledge about a city's or neighborhood's configuration, as well as selecting a route to reach a destination. Traditionally, raised-line pape...
+3. [0.8908] Interactive audio-tactile maps for visually impaired people
+   чанк 4/5 (80 слів): of the visually impaired population reads braille. In France 15% of blind people are braille readers and only 10% can read and write. In the United States, fewer than 10% of the legally blind people are braille readers a...
+4. [0.8904] Interactive audio-tactile maps for visually impaired people
+   чанк 1/5 (80 слів): Visually impaired people face important challenges related to orientation and mobility. Indeed, 56% of visually impaired people in France declared having problems concerning autonomous mobility. These problems often mean...
+5. [0.8843] Interactive audio-tactile maps for visually impaired people
+   чанк 3/5 (80 слів): For instance, due to the specificities of the tactile sense only a limited amount of information can be displayed on a single map, which dramatically increases the number of maps that are needed. For the same reason, it ...
+   → унікальних статей у топ-5: 1
+
+--- semantic (arxiv-chunks-semantic) ---
+1. [0.9265] Interactive audio-tactile maps for visually impaired people
+   чанк 5/5 (64 слів): Indeed, interactive maps have the potential to provide a broad spectrum of the population with spatial knowledge, irrespective of age, impairment, skill level, or other factors. To this regard, they might be an efficient...
+2. [0.9116] Interactive audio-tactile maps for visually impaired people
+   чанк 2/5 (57 слів): Accessible geographic maps are helpful for acquiring knowledge about a city's or neighborhood's configuration, as well as selecting a route to reach a destination. Traditionally, raised-line paper maps with braille text ...
+3. [0.8924] Interactive audio-tactile maps for visually impaired people
+   чанк 3/5 (67 слів): For instance, due to the specificities of the tactile sense only a limited amount of information can be displayed on a single map, which dramatically increases the number of maps that are needed. For the same reason, it ...
+4. [0.8908] Interactive audio-tactile maps for visually impaired people
+   чанк 4/5 (57 слів): In France 15% of blind people are braille readers and only 10% can read and write. In the United States, fewer than 10% of the legally blind people are braille readers and only 10% of blind children actually learn braill...
+5. [0.8855] Interactive audio-tactile maps for visually impaired people
+   чанк 1/5 (63 слів): Visually impaired people face important challenges related to orientation and mobility. Indeed, 56% of visually impaired people in France declared having problems concerning autonomous mobility. These problems often mean...
+   → унікальних статей у топ-5: 1
+
+##########################################################################################
+ЗАПИТ: "nearest neighbor search over encrypted vectors"
+##########################################################################################
+
+--- fixed (arxiv-chunks-fixed) ---
+1. [0.8728] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 1/5 (80 слів): We build a system that answers "which database vectors are most similar to my query?" without the server ever seeing the query. The query is encrypted with fully homomorphic en- cryption (FHE); the server does all its sc...
+2. [0.8491] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 2/5 (80 слів): row under encryption is far too slow, so we combine two ideas - rank reduction (shrink each vector's dimen- sion) and a hierarchy (route to a small candidate set instead of scanning everything) - executed under encryptio...
+3. [0.8437] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 3/5 (80 слів): M face images (512-dim), DataComp-1B (1.39 x 10^9 vectors, 512-dim CLIP), and Deep1B (10^9 vectors, 96-dim). On DataComp-1B we reach a recall@10 of 0.90 against the single labeled answer, or 0.95 when a near-duplicate im...
+4. [0.8396] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 5/5 (70 слів): the full client-server protocol in enough detail to repro- duce it, and report accuracy and latency for every configuration. We also measure what this speed costs: the hierarchy's access pattern leaks the database geomet...
+5. [0.8289] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 4/5 (80 слів): a lighter configuration reaches 0.78/0.83 at ~1.8 s. These are warm (deployable) server-side latencies - client decryption and network transfer are excluded. On Deep1B we reach recall@10 0.90 under all-levels FHE (0.9045...
+   → унікальних статей у топ-5: 1
+
+--- semantic (arxiv-chunks-semantic) ---
+1. [0.8810] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 1/6 (50 слів): We build a system that answers "which database vectors are most similar to my query?" without the server ever seeing the query. The query is encrypted with fully homomorphic en- cryption (FHE); the server does all its sc...
+2. [0.8638] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 2/6 (51 слів): The challenge is speed: at a billion vectors, scoring every row under encryption is far too slow, so we combine two ideas - rank reduction (shrink each vector's dimen- sion) and a hierarchy (route to a small candidate se...
+3. [0.8549] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 3/6 (35 слів): We evaluate on three corpora at very different scales: a face corpus of 222 049 centroids clustered from ~10 M face images (512-dim), DataComp-1B (1.39 x 10^9 vectors, 512-dim CLIP), and Deep1B (10^9 vectors, 96-dim)....
+4. [0.8442] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 6/6 (51 слів): We also measure what this speed costs: the hierarchy's access pattern leaks the database geometry (an observer recovers 72% of the coarse-cell neighbor graph from access patterns alone), and we show that seeded (fixed-gr...
+5. [0.8422] Billion-Scale Nearest-Neighbor Search under Fully Homomorphic Encryption on
+   чанк 4/6 (66 слів): On DataComp-1B we reach a recall@10 of 0.90 against the single labeled answer, or 0.95 when a near-duplicate im- age in the top-10 also counts as correct (the data is web-scraped and full of duplicates), at ~6 s per encr...
+   → унікальних статей у топ-5: 1
+
+##########################################################################################
+ЗАПИТ: "chemical abundances of old metal-poor stars in dwarf galaxies"
+##########################################################################################
+
+--- fixed (arxiv-chunks-fixed) ---
+1. [0.8506] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 1/5 (80 слів): We present NLTE abundances and atmospheric parameters for three metal-poor stars ([Fe/H]<-2) in Coma Berenices ultra-faint dwarf galaxy (UFD). The derived results are based on new photometric observations obtained with t...
+2. [0.8411] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 5/5 (62 слів): All the three stars show low Sr and Ba abundances. These peculiarities in chemical composition argue for a small number of nucleosynthesis events contributed to chemical abundances of these stars. A wide range of metalli...
+3. [0.8404] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 2/5 (80 слів): star, Teffs derived from different colours agree within 20K. Surface gravities (log g) were calculated using a relation between log g, MV, BC, distance, Teff, and mass, adopted as 0.8MSun. The NLTE abundances for Na, Mg,...
+4. [0.8397] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 3/5 (80 слів): of spectral line formation resulted in reinterpretation of the star formation history in Coma Berenices UFD. The derived chemical abundance patterns for three stars differ from each other and from that, which is typical ...
+5. [0.8361] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 4/5 (80 слів): metal-poor stars known to date. Abundance pattern of the S1 star is well reproduced by nucleosynthesis model in metal-free massive stars explosion. The stars S2 and S3, in contrast to S1, show high [alpha/Fe] ratios, for...
+   → унікальних статей у топ-5: 1
+
+--- semantic (arxiv-chunks-semantic) ---
+1. [0.8518] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 1/5 (69 слів): We present NLTE abundances and atmospheric parameters for three metal-poor stars ([Fe/H]<-2) in Coma Berenices ultra-faint dwarf galaxy (UFD). The derived results are based on new photometric observations obtained with t...
+2. [0.8511] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 3/5 (66 слів): The derived chemical abundance patterns for three stars differ from each other and from that, which is typical for the MW halo stars of similar [Fe/H]. The S1 star shows solar [alpha/Fe] and unprecedentedly low [Na/Mg] o...
+3. [0.8475] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 5/5 (32 слів): A wide range of metallicity, 0.65 dex, observed in Coma Berenices is likely produced by inhomogeneous mixing of the interstellar medium, but not an increase in [Fe/H] during a prolonged star formation....
+4. [0.8446] Chemical composition of metal-poor stars in Coma Berenices ultra-faint dwar
+   чанк 2/5 (67 слів): Surface gravities (log g) were calculated using a relation between log g, MV, BC, distance, Teff, and mass, adopted as 0.8MSun. The NLTE abundances for Na, Mg, Ca, Ti, Fe, Ni, Sr, and Ba were determined. A revision of at...
+5. [0.8268] Chemodynamical evolution of the Milky Way disk I: The solar vicinity
+   чанк 2/5 (57 слів): We show that, due to radial migration from mergers at high redshift and the central bar at later times, a sizable fraction of old metal-poor high-[alpha/Fe] stars reaches the solar vicinity. This naturally accounts for a...
+   → унікальних статей у топ-5: 2
+
+##########################################################################################
+ЗАПИТ: "space debris clouds after satellite breakup"
+##########################################################################################
+
+--- fixed (arxiv-chunks-fixed) ---
+1. [0.8880] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 2/5 (80 слів): used by the astronomy community over decades, the risk of new debris clouds forming is also increasing. The MWA constitutes a wide field, rapid response passive radar system and we explore its likely performance in the d...
+2. [0.8784] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 5/5 (62 слів): observation, with only $\sim2\%$ of the debris fragments escaping the sensitive portion of the field of view after 100 seconds, for all collision masses and altitudes. These results show that the MWA is an intrinsically ...
+3. [0.8747] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 1/5 (80 слів): In this paper we consider the use of wide field of view radar sensors such as the Murchison Widefield Array (MWA), a low frequency radio telescope designed for astrophysics and cosmology, for rapid response observations ...
+4. [0.8735] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 3/5 (80 слів): the future. In order to undertake this work, we adapt the NASA EVOLVE 4.0 breakup model, utilising the EVOLVE outputs to produce representative dynamic debris clouds. We find that the MWA is likely to detect a large frac...
+5. [0.8589] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 4/5 (80 слів): LEO, if the MWA can achieve close to optimal detection sensitivity. Useful detection fractions are still achieved for more conservative assumptions. The detection fraction of fragments decreases as a function of altitude...
+   → унікальних статей у топ-5: 1
+
+--- semantic (arxiv-chunks-semantic) ---
+1. [0.8801] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 5/5 (36 слів): These results show that the MWA is an intrinsically useful facility for the rapid characterisation of debris clouds, but that work is required to achieve the data processing within an appropriate timeframe to provide rap...
+2. [0.8791] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 2/5 (69 слів): The MWA constitutes a wide field, rapid response passive radar system and we explore its likely performance in the detection and characterisation of debris clouds. In general, astronomy facilities such as the MWA can pla...
+3. [0.8763] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 1/5 (77 слів): In this paper we consider the use of wide field of view radar sensors such as the Murchison Widefield Array (MWA), a low frequency radio telescope designed for astrophysics and cosmology, for rapid response observations ...
+4. [0.8586] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 4/5 (49 слів): Encouragingly, we find that the wide field nature of the MWA allows the full evolving debris clouds to be observed in a single observation, with only $\sim2\%$ of the debris fragments escaping the sensitive portion of th...
+5. [0.8454] Simulations of orbital debris clouds due to breakup events and their charac
+   чанк 3/5 (71 слів): We find that the MWA is likely to detect a large fraction (>70%) of modelled debris cloud fragments for collision masses between 100 kg and 1000 kg for orbits in the lower part of LEO, if the MWA can achieve close to opt...
+   → унікальних статей у топ-5: 1
